@@ -98,3 +98,7 @@ This project demonstrates the complete engineering pipeline required to create a
 - Calibration and experimental validation  
 
 The full conference paper is included in this repository for reference.
+
+> **Additional Materials**  
+> Researchers who require access to source code, experimental datasets, calibration files, or other supplementary materials associated with this study may contact **Amirhossein Ehsani** at **amirhosseinehsani80@gmail.com**. Relevant resources can be provided upon reasonable request for scholarly and research purposes.
+
